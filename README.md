@@ -1,5 +1,5 @@
 # 💫 About Me:
-## Hey there 👋<br>- 👨‍🎓 I am a Computer Science student.<br>- 🔭 I have an interest in Web Development, Game Development, AI/ML/Data Science, Data Structures/Algorithms.<br>- 🌱 If you want to see more stuff I do, check out my [links](https://linktr.ee/amrmur).<br>- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/amrit-murali/) or reach out to me at amura017@fiu.edu.
+## Hey there 👋<br>- 👨‍🎓 I am a Software Engineer.<br>- 🔭 I have an interest in Web Development, Game Development, AI/ML/Data Science, Data Structures/Algorithms.<br>- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/amrit-murali/) or reach out to me at amura017@fiu.edu.
 
 
 ## 🌐 Socials:
